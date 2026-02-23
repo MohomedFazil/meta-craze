@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-brutal-black text-brutal-white font-mono overflow-x-hidden;
+  }
+  
+  /* Hide scrollbar for cleaner brutalist look but allow scrolling */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-brutal-black;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-electric-orange;
+  }
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
+  color: transparent;
+}
+
+.text-outline-orange {
+  -webkit-text-stroke: 1px #FF0000;
+  color: transparent;
+}
